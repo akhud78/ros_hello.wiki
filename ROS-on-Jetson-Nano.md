@@ -1,9 +1,25 @@
 # Installation
 ## Ubuntu
-- Jetson Nano Headless Setup
+- [Headless Mode Flow in oem-config](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fflashing.html%23wwpID0E0WB0HA)
 ```
 sudo apt-get install screen
 sudo screen /dev/ttyACM0 115200
+```
+- NVIDIA does not recommend choosing the wireless network interface at this time ⚠️ 
+- Select **Ethernet** as the primary network interface
+```
+sudo update
+sudo upgrade
+sudo shutdown -r 0
+```
+- [Configure WiFi Connections](https://docs.ubuntu.com/core/en/stacks/network/network-manager/docs/configure-wifi-connections)
+- [Remove all deb installation packages](https://elinux.org/Jetson/FAQ/BSP/RootFS_Reduction)
+```
+sudo apt clean
+sudo rm /etc/apt/sources.list.d/*
+sudo rm -rf /var/cuda-repo-10-0-local-10.0.326/ /var/visionworks-repo/ \
+    /var/visionworks-sfm-repo/ /var/visionworks-tracking-repo
+sudo apt-get purge thunderbird libreoffice-common
 ```
 ## ROS Melodic
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
