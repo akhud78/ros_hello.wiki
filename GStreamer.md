@@ -10,14 +10,14 @@ gst-launch-1.0 -e v4l2src device='/dev/video0' ! \
 ```
 ## CSI
 - [Video Streaming](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Faccelerated_gstreamer.html%23wwpID0E0GN0HA)
-- Source
+- Run on Jetson. Send video to host=192.168.1.50 port=1234 
 ```
 gst-launch-1.0 nvarguscamerasrc ! \
     'video/x-raw(memory:NVMM), format=NV12, width=1280, height=720' ! \
     nvv4l2h264enc insert-sps-pps=true ! h264parse ! rtph264pay pt=96 ! \
     udpsink host=192.168.1.50 port=1234 sync=false -e
 ```
-- Sink
+- Run on Host
 ```
 gst-launch-1.0 -v udpsrc port=1234 ! \
     'application/x-rtp, media=video, clock-rate=90000, encoding-name=H264' ! \
