@@ -1,6 +1,8 @@
 # Camera
 ## Logitech C920
-- Simple test
+- Install **v4l-utils** video4linux command line utilities .
+- Set power line frequency to 50 Hz (default 60 Hz).
+- Run simple video test.
 ```
 sudo apt install v4l-utils
 v4l2-ctl --list-devices
@@ -10,7 +12,7 @@ gst-launch-1.0 -e v4l2src device='/dev/video0' ! \
 ```
 ## CSI-Camera 
 ### Video Streaming from Jetson to Host
-- Let's say Jetson IP is 192.168.1.44. Run on Jetson gst-launch.   
+- Let's say Jetson IP is 192.168.1.44. Run on Jetson **gst-launch**.   
 - Send video to host=192.168.1.50 port=1234 
 ```
 ssh avk@192.168.1.44
