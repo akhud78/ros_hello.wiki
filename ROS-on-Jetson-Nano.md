@@ -1,4 +1,11 @@
 # Installation
+## Ubuntu
+- Jetson Nano Headless Setup
+```
+sudo apt-get install screen
+sudo screen /dev/ttyACM0 115200
+```
+## ROS Melodic
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
 - Setup your sources.list
 - Set up your keys
@@ -51,6 +58,7 @@ catkin_make
 roscore
 ```
 # Links
+- [Jetson Nano – Headless Setup](https://www.jetsonhacks.com/2019/08/21/jetson-nano-headless-setup/)
 - [Install ROS on Jetson Nano](https://www.jetsonhacks.com/2019/10/23/install-ros-on-jetson-nano/)
 - https://github.com/dusty-nv/ros_deep_learning
 - [Введение в ROS](http://docs.voltbro.ru/starting-ros/)
