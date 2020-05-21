@@ -1,5 +1,8 @@
 # Installation
 ## Ubuntu
+- [Write Image to the microSD Card](https://developer.nvidia.com/embedded/learn/get-started-jetson-nano-devkit#write)
+- You will need to supply power to the Jetson through the barrel jack (don’t forget the jumper on J48!).
+- Connect the micro-USB connector to the Jetson, and the other end of the USB cable to the host PC.
 - [Headless Mode Flow in oem-config](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fflashing.html%23wwpID0E0WB0HA)
 ```
 sudo apt-get install screen
