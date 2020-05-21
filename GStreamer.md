@@ -24,6 +24,6 @@ gst-launch-1.0 -v udpsrc port=1234 ! \
     'application/x-rtp, media=video, clock-rate=90000, encoding-name=H264' ! \
     rtph264depay ! h264parse ! decodebin ! videoconvert ! xvimagesink sync=false
 ```
-# Link
+# Links
 - https://github.com/JetsonHacksNano/CSI-Camera
 - [Video Streaming with GStreamer-1.0](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Faccelerated_gstreamer.html%23wwpID0E0GN0HA)
