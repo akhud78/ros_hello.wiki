@@ -2,14 +2,13 @@
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
 - Setup your sources.list
 - Set up your keys
-- Installation
 ```
 sudo apt update
 sudo apt install ros-melodic-ros-base
 ```
-```
 ## Environment setup
 - Add to bashrc
+
 ```
 # Set ROS Melodic
 source /opt/ros/melodic/setup.bash
