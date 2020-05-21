@@ -13,7 +13,12 @@ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31
 sudo apt update
 sudo apt install ros-melodic-ros-base
 ```
-## jetson-inference
+- for jetson-inference
+```
+sudo apt-get install ros-melodic-image-transport
+sudo apt-get install ros-melodic-image-publisher
+sudo apt-get install ros-melodic-vision-msgs
+```
 ```
 ```
 # Links
