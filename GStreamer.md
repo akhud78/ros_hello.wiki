@@ -9,8 +9,9 @@ gst-launch-1.0 -e v4l2src device='/dev/video0' ! \
     'video/x-raw, width=1280, height=720' ! xvimagesink
 ```
 ## CSI-Camera 
-### Video Streaming
-- Run on Jetson. Send video to host=192.168.1.50 port=1234 
+### Video Streaming from Jetson to Host
+- Let's say Jetson IP is 192.168.1.44. Run on Jetson gst-launch.   
+- Send video to host=192.168.1.50 port=1234 
 ```
 ssh avk@192.168.1.44
 gst-launch-1.0 nvarguscamerasrc ! \
