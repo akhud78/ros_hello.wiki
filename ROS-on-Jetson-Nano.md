@@ -35,6 +35,7 @@ sudo apt-get install ros-melodic-image-transport
 sudo apt-get install ros-melodic-image-publisher
 sudo apt-get install ros-melodic-vision-msgs
 ```
+- Initialize rosdep
 ```
 sudo rosdep init
 rosdep update
