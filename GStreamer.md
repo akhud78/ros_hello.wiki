@@ -17,3 +17,9 @@ gst-launch-1.0 nvarguscamerasrc ! \
     nvv4l2h264enc insert-sps-pps=true ! h264parse ! rtph264pay pt=96 ! \
     udpsink host=192.168.1.50 port=1234 sync=false -e
 ```
+- Sink
+```
+gst-launch-1.0 -v udpsrc port=1234 ! \
+    "application/x-rtp,media=(string)video,clock-rate=(int)90000,encoding-name=(string)H264" ! \
+    rtph264depay ! h264parse ! decodebin ! videoconvert ! xvimagesink sync=false
+```
