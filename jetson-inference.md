@@ -12,5 +12,17 @@ $ make -j$(nproc)
 $ sudo make install
 $ sudo ldconfig
 ```
+# Examples
+- [Coding Your Own Image Recognition Program (C++)](https://github.com/dusty-nv/jetson-inference/blob/master/docs/imagenet-example-2.md)
+```
+$ cd ~
+$ cd jetson-inference/examples/my-recognition
+$ mkdir build && cd build
+$ cmake ..
+$ make
+$ ./my-recognition ../polar_bear.jpg
+...
+class 0296 - 0.999999  (ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus)
+```
 # Links
 - https://github.com/dusty-nv/jetson-inference
