@@ -1,7 +1,5 @@
 # Installation
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
-# Links
-- [Install ROS on Jetson Nano](https://www.jetsonhacks.com/2019/10/23/install-ros-on-jetson-nano/)
 - Setup your sources.list
 ```
 sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
@@ -15,3 +13,9 @@ sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31
 sudo apt update
 sudo apt install ros-melodic-ros-base
 ```
+##jetson-inference
+```
+```
+# Links
+- [Install ROS on Jetson Nano](https://www.jetsonhacks.com/2019/10/23/install-ros-on-jetson-nano/)
+- https://github.com/dusty-nv/ros_deep_learning
