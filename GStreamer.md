@@ -9,7 +9,6 @@ gst-launch-1.0 -e v4l2src device='/dev/video0' ! \
     'video/x-raw, width=1280, height=720' ! xvimagesink
 ```
 ## CSI-Camera
-- [Video Streaming](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Faccelerated_gstreamer.html%23wwpID0E0GN0HA)
 - Run on Jetson. Send video to host=192.168.1.50 port=1234 
 ```
 gst-launch-1.0 nvarguscamerasrc ! \
@@ -25,3 +24,4 @@ gst-launch-1.0 -v udpsrc port=1234 ! \
 ```
 # Link
 - https://github.com/JetsonHacksNano/CSI-Camera
+- [Video Streaming](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Faccelerated_gstreamer.html%23wwpID0E0GN0HA)
