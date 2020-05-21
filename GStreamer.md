@@ -11,6 +11,7 @@ gst-launch-1.0 -e v4l2src device='/dev/video0' ! \
 ## CSI-Camera
 - Run on Jetson. Send video to host=192.168.1.50 port=1234 
 ```
+ssh avk@192.168.1.44
 gst-launch-1.0 nvarguscamerasrc ! \
     'video/x-raw(memory:NVMM), format=NV12, width=1280, height=720' ! \
     nvv4l2h264enc insert-sps-pps=true ! h264parse ! rtph264pay pt=96 ! \
