@@ -8,11 +8,12 @@ sudo apt-get install screen
 sudo screen /dev/ttyACM0 115200
 ```
 - NVIDIA does not recommend choosing the wireless network interface at this time ⚠️ 
-- Select **Ethernet** as the primary network interface
+- Select **Ethernet** as the primary network interface. Let's say Jetson IP is 192.168.1.44. 
 ```
 sudo update
 sudo upgrade
-sudo shutdown -r 0
+sudo shutdown -r 0 # and wait ~45 seconds 
+ssh avk@192.168.1.44
 ```
 - [Configure WiFi Connections](https://docs.ubuntu.com/core/en/stacks/network/network-manager/docs/configure-wifi-connections)
 - [Remove all deb installation packages](https://elinux.org/Jetson/FAQ/BSP/RootFS_Reduction)
