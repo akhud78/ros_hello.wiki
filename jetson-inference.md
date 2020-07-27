@@ -12,6 +12,16 @@ $ make -j$(nproc)
 $ sudo make install
 $ sudo ldconfig
 ```
+## Update before build
+```
+$ cd jetson-inference
+$ git status
+$ git add .
+$ git stash
+$ git pull
+$ git submodule update --init --recursive
+$ git stash pop
+```
 # Examples
 - [Coding Your Own Image Recognition Program (C++)](https://github.com/dusty-nv/jetson-inference/blob/master/docs/imagenet-example-2.md)
 ```
