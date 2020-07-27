@@ -53,4 +53,4 @@ class 0296 - 0.999999  (ice bear, polar bear, Ursus Maritimus, Thalarctos mariti
 ```
 # Links
 - https://github.com/dusty-nv/jetson-inference
-- [Unable to install nvidia drivers on Ubuntu 18.04](https://askubuntu.com/questions/1077493/unable-to-install-nvidia-drivers-on-ubuntu-18-04)
+- https://github.com/dusty-nv/ros_deep_learning
