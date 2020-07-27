@@ -12,6 +12,10 @@ $ make -j$(nproc)
 $ sudo make install
 $ sudo ldconfig
 ```
+## Maximize jetson performance
+```
+$ sudo jetson_clocks --fan # set PWM fan speed to maximal
+```
 ## Update before build
 - Save local changes while pulling (CMakeLists.txt)
 ```
