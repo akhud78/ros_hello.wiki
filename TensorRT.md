@@ -1,4 +1,6 @@
-- [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) Programmable Inference Accelerator
+## Documentation
+- [TensorRT 7.1.3 Developer Guide](https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html)
+- [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) - Programmable Inference Accelerator
 ### Version
 ```
 $ dpkg -l | grep TensorRT
