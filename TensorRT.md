@@ -1,0 +1,9 @@
+- [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) Programmable Inference Accelerator
+### Version
+```
+$ dpkg -l | grep TensorRT
+ii  graphsurgeon-tf  7.1.3-1+cuda10.2  amd64  GraphSurgeon for TensorRT package
+ii  libnvinfer-bin   7.1.3-1+cuda10.2  amd64  TensorRT binaries
+```
+### ONNX
+- [ONNX Runtime integration with NVIDIA TensorRT in preview](https://azure.microsoft.com/en-us/blog/onnx-runtime-integration-with-nvidia-tensorrt-in-preview/)
