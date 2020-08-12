@@ -3,7 +3,7 @@
 ```
 $ sudo apt-get update
 $ sudo apt-get install git cmake libpython3-dev python3-numpy
-$ git clone https://github.com/dusty-nv/jetson-inference # add -b 20200514 for old version
+$ git clone https://github.com/dusty-nv/jetson-inference # add -b 20200714 for old version
 $ cd jetson-inference
 $ git submodule update --init
 $ mkdir build
