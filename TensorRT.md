@@ -2,6 +2,7 @@
 - [TensorRT 7.1.3 Developer Guide](https://docs.nvidia.com/deeplearning/tensorrt/developer-guide/index.html)
 - [NVIDIA TensorRT](https://developer.nvidia.com/tensorrt) - Programmable Inference Accelerator
 - https://elinux.org/TensorRT
+- [How to Install JetPack](https://docs.nvidia.com/jetson/jetpack/install-jetpack/index.html)
 ## Version
 ### TensorRT and CUDA
 ```
