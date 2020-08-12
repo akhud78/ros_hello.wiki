@@ -63,6 +63,7 @@ sudo apt-get install ros-melodic-vision-msgs
 ```
 - Initialize rosdep
 ```
+sudo apt install python-rosdep
 sudo rosdep init
 rosdep update
 ```
