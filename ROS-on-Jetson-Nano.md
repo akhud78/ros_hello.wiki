@@ -21,7 +21,7 @@ ssh avk@192.168.1.44
 - [JetsonNano - Useful tips before using Nano](https://spyjetson.blogspot.com/2019/09/jetson-nano-useful-tips-before-you.html)
 ```
 $ cat /etc/nv_tegra_release 
-# R32 (release), REVISION: 4.3, GCID: 21589087, BOARD: t210ref, EABI: aarch64, DATE: Fri Jun 26 04:38:25 UTC 2020
+# R32 (release), REVISION: 4.3, GCID: 21589087, BOARD: t210ref, EABI: aarch64, DATE: ...
 ```
 ### Increase swap memory
 ```
