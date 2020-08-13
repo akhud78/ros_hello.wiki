@@ -16,13 +16,29 @@ sudo shutdown -r 0 # and wait ~45 seconds
 ssh avk@192.168.1.44
 ```
 - [Configure WiFi Connections](https://docs.ubuntu.com/core/en/stacks/network/network-manager/docs/configure-wifi-connections)
+
+## Useful tips
+- [JetsonNano - Useful tips before using Nano](https://spyjetson.blogspot.com/2019/09/jetson-nano-useful-tips-before-you.html)
+```
+$ cat /etc/nv_tegra_release 
+# R32 (release), REVISION: 4.3, GCID: 21589087, BOARD: t210ref, EABI: aarch64, DATE: Fri Jun 26 04:38:25 UTC 2020
+```
+### Increase swap memory
+```
+git clone https://github.com/JetsonHacksNano/installSwapfile
+cd installSwapfile
+./installSwapfile.sh
+...
+Setting up swapspace version 1, size = 6 GiB
+...
+Reboot to make sure changes are in effect
+```
+### Remove LibreOffice
 - [Remove all deb installation packages](https://elinux.org/Jetson/FAQ/BSP/RootFS_Reduction)
 ```
+sudo apt-get purge thunderbird libreoffice*
 sudo apt clean
-sudo rm /etc/apt/sources.list.d/*
-sudo rm -rf /var/cuda-repo-10-0-local-10.0.326/ /var/visionworks-repo/ \
-    /var/visionworks-sfm-repo/ /var/visionworks-tracking-repo
-sudo apt-get purge thunderbird libreoffice-common
+apt-get autoremove
 ```
 ## ROS Melodic
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
