@@ -38,7 +38,7 @@ Reboot to make sure changes are in effect
 ```
 sudo apt-get purge thunderbird libreoffice*
 sudo apt clean
-apt-get autoremove
+sudo apt-get autoremove
 ```
 ## ROS Melodic
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
