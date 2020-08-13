@@ -4,7 +4,7 @@
 - You will need to supply power to the Jetson through the barrel jack (don’t forget the jumper on J48!). Connect the micro-USB connector to the Jetson, and the other end of the USB cable to the host PC.
 - [Headless Mode Flow in oem-config](https://docs.nvidia.com/jetson/l4t/index.html#page/Tegra%2520Linux%2520Driver%2520Package%2520Development%2520Guide%2Fflashing.html%23wwpID0E0WB0HA)
 ```
-sudo apt-get install screen
+sudo apt install screen
 sudo screen /dev/ttyACM0 115200
 ```
 - NVIDIA does not recommend choosing the wireless network interface at this time ⚠️ 
@@ -33,13 +33,22 @@ Setting up swapspace version 1, size = 6 GiB
 ...
 Reboot to make sure changes are in effect
 ```
+### Install tools
+```
+sudo apt install mc nano meld geany retext
+```
+Run this tool to maximize the Jetson Nano performance:
+```
+sudo jetson_clocks
+```
 ### Remove LibreOffice
 - [Remove all deb installation packages](https://elinux.org/Jetson/FAQ/BSP/RootFS_Reduction)
 ```
-sudo apt-get purge thunderbird libreoffice*
+sudo apt purge thunderbird libreoffice*
 sudo apt clean
-sudo apt-get autoremove
+sudo apt autoremove
 ```
+
 ## ROS Melodic
 - [Ubuntu install of ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu)
 - Setup your sources.list
@@ -73,9 +82,9 @@ source ~/.bashrc
 
 - for jetson-inference
 ```
-sudo apt-get install ros-melodic-image-transport
-sudo apt-get install ros-melodic-image-publisher
-sudo apt-get install ros-melodic-vision-msgs
+sudo apt install ros-melodic-image-transport
+sudo apt install ros-melodic-image-publisher
+sudo apt install ros-melodic-vision-msgs
 ```
 - Initialize rosdep
 ```
