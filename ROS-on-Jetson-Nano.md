@@ -37,6 +37,13 @@ Reboot to make sure changes are in effect
 ```
 sudo apt install mc nano meld geany retext
 ```
+- [Monitoring Jetson Series](https://spyjetson.blogspot.com/2019/11/monitoring-jetson-series.html)
+```
+sudo apt install python-pip
+su -
+pip install -U jetson-stats
+jtop
+```
 Run this tool to maximize the Jetson Nano performance:
 ```
 sudo jetson_clocks
