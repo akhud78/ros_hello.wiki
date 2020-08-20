@@ -75,9 +75,10 @@ Batch Accumulation: 5
 Group Name: Detection
 Model Name: Egohands
 ```
-- Download [detectnet_network.prototxt](https://raw.githubusercontent.com/NVIDIA/caffe/caffe-0.15/examples/kitti/detectnet_network.prototxt) and [KITTI weights](https://disq.us/url?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1D3kSf2TPbR_QRi9dOriPsBerfEgXIcG0%2Fview%3Fusp%3Dsharing%3ALk2MBWwoo0NXFdRvSU01eamiQ7o&cuid=4880657) to `$DROOT/DATA/models`
+- Download [detectnet_network.prototxt](https://raw.githubusercontent.com/NVIDIA/caffe/caffe-0.15/examples/kitti/detectnet_network.prototxt) 
 - Modify image width and height correctly (1280x720) in the prototxt file  
 - In `Custom Network` copy/paste the contents of prototxt file
+- Download [KITTI weights](https://disq.us/url?url=https%3A%2F%2Fdrive.google.com%2Ffile%2Fd%2F1D3kSf2TPbR_QRi9dOriPsBerfEgXIcG0%2Fview%3Fusp%3Dsharing%3ALk2MBWwoo0NXFdRvSU01eamiQ7o&cuid=4880657) to `$DROOT/DATA/models`
 - Then specify the path to your `KITTI weights` under the Pretrained Model field
   - Pretrained model: `/opt/models/20170811-171849-bace_epoch_30.0/snapshot_iter_11970.caffemodel`
 ### Testing
