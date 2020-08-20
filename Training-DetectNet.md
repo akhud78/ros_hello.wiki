@@ -42,6 +42,10 @@ avk@zwork:/mnt/EXT/DATA/egohands_kitti_formatted$ tree -d
     ├── images
     └── labels
 ```
+- DetectNet label txt files example (yes, use `car` not `hand` and i don't know why)
+```
+car 0 0 0 488 581 735 720 0 0 0 0 0 0 0 0
+```
 
 ## Training with DIGITS 
 ### Importing Dataset
@@ -54,7 +58,7 @@ Training label folder: /mnt/train/labels
 Validation image folder: /mnt/val/images
 Validation label folder: /mnt/val/labels
 Pad image (Width x Height): 1280 x 720
-Custom classes: dontcare, hands
+Custom classes: dontcare, car
 Group Name: Detection
 Dataset Name: Egohands
 ```
