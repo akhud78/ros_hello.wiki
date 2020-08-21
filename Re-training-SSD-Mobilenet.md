@@ -61,13 +61,12 @@ python3 train_ssd.py --model-dir=models/driver --batch-size=12 --num-epochs=30 #
 ```
 ## Converting the Model to ONNX
 ```
-python3 onnx_export.py --model-dir=models/driver \
-  --output=ssd-mobilenet-human-c5i5000.onnx # 5 classes and 5000 images
+python3 onnx_export.py --model-dir=models/driver
 ...
 found best checkpoint with loss 4.839356 
   (models/driver/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth)
 ...
-model exported to:  models/driver/ssd-mobilenet-human-c5i5000.onnx
+model exported to:  models/driver/ssd-mobilenet.onnx
 
 ```
 ## Processing Images with TensorRT
@@ -75,14 +74,14 @@ To run these commands, the working directory of your terminal should still be lo
 
 ```
 mkdir -p test_driver/c1
-detectnet --model=models/driver/ssd-mobilenet-human-c5i5000.onnx \
+detectnet --model=models/driver/ssd-mobilenet.onnx \
   --labels=models/driver/labels.txt \
   --input-blob=input_0 --output-cvg=scores --output-bbox=boxes \
   "~/seine/images/driver/c1/*.jpg" test_driver/c1
 ```
 ## Running the Live Camera Program
 ```
-detectnet --model=models/driver/ssd-mobilenet-human-c5i5000.onnx \
+detectnet --model=models/driver/ssd-mobilenet.onnx \
   --labels=models/driver/labels.txt \
   --input-blob=input_0 --output-cvg=scores --output-bbox=boxes \
   csi://0
