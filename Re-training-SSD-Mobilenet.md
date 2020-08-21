@@ -12,4 +12,17 @@ This will download the base model to ssd/models and install some required Python
 ## Downloading the Data
 - [Open Images dataset](https://storage.googleapis.com/openimages/web/visualizer/index.html?set=train&type=detection&c=%2Fm%2F0fp6w)
   - [class list](https://github.com/dusty-nv/pytorch-ssd/blob/master/open_images_classes.txt)
+- The classes that we'll be using are
+  - Bottle
+  - Coffee cup
+  - Drink
+  - Human face
+  - Human hand
+  - Human head
+  - Mobile phone
+  - Person
+  - Tablet computer
 ### Limiting the Amount of Data
+```
+$ python3 open_images_downloader.py --stats-only --class-names "Bottle, Coffee cup, Drink, Human face, Human hand, Mobile phone, Tablet computer"
+```
