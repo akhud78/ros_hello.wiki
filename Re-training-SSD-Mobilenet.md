@@ -81,4 +81,9 @@ detectnet --model=models/driver/ssd-mobilenet-human-c5i5000.onnx \
   "~/seine/images/driver/c1/*.jpg" test_driver/c1
 ```
 ## Running the Live Camera Program
-
+```
+detectnet --model=models/driver/ssd-mobilenet-human-c5i5000.onnx \
+  --labels=models/driver/labels.txt \
+  --input-blob=input_0 --output-cvg=scores --output-bbox=boxes \
+  csi://0
+```
