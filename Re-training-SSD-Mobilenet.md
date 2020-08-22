@@ -94,3 +94,11 @@ python3 open_images_downloader.py --max-images=10000 --class-names \
 ...
 python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # GPU: GTX-1070
 ```
+
+### ssd-human-v3
+```
+python3 open_images_downloader.py --max-images=15000 --class-names \
+"Human arm,Human eye,Human hand,Human head,Human nose"
+...
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # GPU: GTX-1070
+```
