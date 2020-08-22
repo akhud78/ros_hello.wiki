@@ -51,38 +51,46 @@ $ python3 open_images_downloader.py --max-images=5000 --class-names \
 ```
 ## Training the SSD-Mobilenet Model
 ```
-python3 train_ssd.py --model-dir=models/driver --batch-size=12 --num-epochs=30 # GPU: GTX-1070
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # GPU: GTX-1070
 2020-08-21 12:47:38 - Epoch: 0, Step: 10/309, Avg Loss: 12.8023, Avg Regression Loss 5.6208, ...
 ...
-2020-08-21 12:49:14 - Saved model models/driver/mb1-ssd-Epoch-0-Loss-5.953541505627516.pth
+2020-08-21 12:49:14 - Saved model models/human/mb1-ssd-Epoch-0-Loss-5.953541505627516.pth
 ...
-2020-08-21 13:35:12 - Saved model models/driver/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth
+2020-08-21 13:35:12 - Saved model models/human/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth
 2020-08-21 13:35:12 - Task done, exiting program.
 ```
 ## Converting the Model to ONNX
 ```
-python3 onnx_export.py --model-dir=models/driver
+python3 onnx_export.py --model-dir=models/human
 ...
 found best checkpoint with loss 4.839356 
-  (models/driver/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth)
+  (models/human/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth)
 ...
-model exported to:  models/driver/ssd-mobilenet.onnx
+model exported to:  models/human/ssd-mobilenet.onnx
 
 ```
 ## Processing Images with TensorRT
 To run these commands, the working directory of your terminal should still be located in: `jetson-inference/python/training/detection/ssd/`
 
 ```
-mkdir -p test_driver/c1
-detectnet --model=models/driver/ssd-mobilenet.onnx \
-  --labels=models/driver/labels.txt \
+mkdir -p test_human/c1
+detectnet --model=models/human/ssd-mobilenet.onnx \
+  --labels=models/human/labels.txt \
   --input-blob=input_0 --output-cvg=scores --output-bbox=boxes \
-  "~/seine/images/driver/c1/*.jpg" test_driver/c1
+  "~/seine/images/driver/c1/*.jpg" test_human/c1
 ```
 ## Running the Live Camera Program
 ```
-detectnet --model=models/driver/ssd-mobilenet.onnx \
-  --labels=models/driver/labels.txt \
+detectnet --model=models/human/ssd-mobilenet.onnx \
+  --labels=models/human/labels.txt \
   --input-blob=input_0 --output-cvg=scores --output-bbox=boxes \
   csi://0
+```
+## Misc
+### ssd-human-v2
+```
+python3 open_images_downloader.py --max-images=10000 --class-names \
+"Human arm,Human eye,Human hand,Human head,Human nose,Human face"
+...
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # GPU: GTX-1070
 ```
