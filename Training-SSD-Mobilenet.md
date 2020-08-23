@@ -59,6 +59,11 @@ python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # 
 2020-08-21 13:35:12 - Saved model models/human/mb1-ssd-Epoch-29-Loss-4.839355590866833.pth
 2020-08-21 13:35:12 - Task done, exiting program.
 ```
+### Resume training
+```
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=10 \
+  --resume=models/human/mb1-ssd-Epoch-0-Loss-5.953541505627516.pth
+```
 ## Converting the Model to ONNX
 ```
 python3 onnx_export.py --model-dir=models/human
