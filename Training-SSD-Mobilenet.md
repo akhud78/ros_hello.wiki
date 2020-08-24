@@ -94,10 +94,10 @@ detectnet --model=models/human/ssd-mobilenet.onnx \
 ## Misc
 ### ssd-human-v2
 ```
-python3 open_images_downloader.py --max-images=5000 --class-names \
+python3 open_images_downloader.py --max-images=10000 --class-names \
 "Human arm,Human hand,Human head"
 ...
-python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # GPU: GTX-1070
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=100 # GPU: GTX-1070
 ```
 
 ### ssd-human-v3
@@ -105,5 +105,5 @@ python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30 # 
 python3 open_images_downloader.py --max-images=15000 --class-names \
 "Human arm,Human eye,Human hand,Human head,Human nose,Human hair"
 ...
-python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=30
+python3 train_ssd.py --model-dir=models/human --batch-size=12 --num-epochs=100
 ```
