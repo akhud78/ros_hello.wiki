@@ -1,5 +1,1 @@
-# DeepStream
-
-## Table of Contents
-
-- [DeepStream overview](overview.md)
+- [DeepStream overview](deepstream_overview.md)
