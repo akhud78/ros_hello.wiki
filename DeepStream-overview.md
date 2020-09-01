@@ -1,1 +1,0 @@
-DeepStream is a streaming analytic toolkit to build AI-powered applications.
